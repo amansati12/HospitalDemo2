@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Riddhi Hospital Porbandar | Trusted Healthcare for Your Family</title>
+  <meta name="description" content="Riddhi Hospital Porbandar — expert gynecology, obstetrics, pediatrics and women's healthcare."/>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <style>
+    /* HOME HERO */
+    .hero{position:relative;background:var(--grad-hero);min-height:calc(100vh - var(--nav-h) - 40px);display:flex;align-items:center;overflow:hidden}
+    .h-shape{position:absolute;border-radius:50%;opacity:.07}
+    .h-s1{width:560px;height:560px;background:var(--primary);top:-170px;right:-70px;animation:hs 8s ease-in-out infinite}
+    .h-s2{width:360px;height:360px;background:var(--teal);bottom:-110px;left:-55px;animation:hs 10s ease-in-out infinite reverse}
+    @keyframes hs{0%,100%{transform:translate(0,0)}50%{transform:translate(16px,-16px)}}
+    .h-ov{position:absolute;inset:0;background:radial-gradient(ellipse at 28% 50%,rgba(26,125,196,.1),transparent 68%)}
+    .hero-wrap{position:relative;z-index:2;padding:78px 0 66px}
+    .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(10px);color:rgba(255,255,255,.9);font-size:12.5px;font-weight:500;padding:7px 18px;border-radius:999px;margin-bottom:20px}
+    .hero-title{font-size:clamp(30px,5vw,54px);font-weight:800;color:#fff;line-height:1.15;margin-bottom:16px}
+    .hero-sub{font-size:16.5px;color:rgba(255,255,255,.76);max-width:460px;margin-bottom:8px}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+    .hero-quick{display:flex;flex-wrap:wrap;gap:24px;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1)}
+    .hq-item{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.68);font-size:13px}
+    .hq-item i{color:var(--teal);font-size:14px}
+    /* Hero Visual */
+    .hero-visual{position:relative;width:100%;max-width:500px;padding:28px 8px}
+    .h-main-card{background:rgba(255,255,255,.87);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.55);border-radius:26px;overflow:hidden;box-shadow:0 22px 60px rgba(0,0,0,.2)}
+    .h-hosp-ph{height:300px;background:linear-gradient(135deg,#1a4a6e,#0d6e5e);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;gap:13px}
+    .h-hosp-ph i{font-size:66px;opacity:.8}
+    .h-hosp-ph strong{font-size:20px;font-weight:700}
+    .h-hosp-ph small{font-size:12.5px;opacity:.58}
+    .h-float{position:absolute;background:#fff;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,.16);padding:12px 15px;display:flex;align-items:center;gap:10px;animation:hfc 4s ease-in-out infinite;z-index:10}
+    [data-theme="dark"] .h-float{background:#1e293b;border:1px solid #334155}
+    .hf1{top:4px;right:-14px;animation-delay:0s}
+    .hf2{bottom:50px;left:-18px;animation-delay:1.4s}
+    .hf3{bottom:4px;right:14px;animation-delay:.7s}
+    @keyframes hfc{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+    .hf-ico{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+    .hf-ico.b{background:var(--primary-light);color:var(--primary)}
+    .hf-ico.g{background:#dcfce7;color:#16a34a}
+    .hf-ico.y{background:#fef9c3;color:#ca8a04}
+    .hf-info{display:flex;flex-direction:column}
+    .hf-info strong{font-size:17px;font-weight:800;color:var(--text-dark);line-height:1}
+    .hf-info span{font-size:10.5px;color:var(--text-muted);font-weight:500}
+    /* Why Cards */
+    .why-card{background:var(--white);border-radius:var(--r-lg);padding:26px 20px;text-align:center;box-shadow:var(--shadow-sm);border:1px solid var(--border);transition:var(--tr-slow);height:100%}
+    [data-theme="dark"] .why-card{background:#1e293b;border-color:#334155}
+    .why-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--primary-light)}
+    .why-ico{width:64px;height:64px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 16px;transition:var(--tr)}
+    .why-card:hover .why-ico{transform:scale(1.12) rotate(-5deg)}
+    .why-card h5{font-size:16px;font-weight:700;color:var(--text-dark);margin-bottom:9px}
+    .why-card p{font-size:13.5px;color:var(--text-muted);margin:0;line-height:1.65}
+    /* About mini */
+    .ab-ph{height:370px;background:var(--grad-hero);border-radius:var(--r-xl);display:flex;flex-direction:column;align-items:center;justify-content:center;color:rgba(255,255,255,.8);gap:14px;box-shadow:var(--shadow-xl)}
+    .ab-ph i{font-size:70px}
+    .ab-ph span{font-size:17px;font-weight:700;color:#fff}
+    .ab-badge{position:absolute;bottom:-14px;right:-14px;background:var(--grad-primary);color:#fff;border-radius:var(--r-lg);padding:14px 18px;display:flex;align-items:center;gap:11px;box-shadow:var(--shadow-lg)}
+    .ab-badge strong{font-size:22px;font-weight:800;display:block;line-height:1}
+    .ab-badge span{font-size:11px;opacity:.85}
+    .chk-item{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:500;color:var(--text-body);margin-bottom:10px}
+    .chk-item i{color:var(--teal);font-size:15px;flex-shrink:0}
+    /* Testi carousel indicators */
+    .tc-dots{position:relative;display:flex;justify-content:center;gap:7px;margin-top:32px}
+    .tc-dots button{width:26px;height:4px;border-radius:2px;background:var(--mid-gray)!important;opacity:1;border:none}
+    .tc-dots button.active{background:var(--primary)!important;width:38px}
+    @media(max-width:991px){.hero{min-height:auto}}
+    @media(max-width:767px){.hf1,.hf2,.hf3{display:none}.hero-wrap{padding:50px 0 40px}}
+  </style>
+</head>
+<body data-theme="light">
+
+<!-- ═══ TICKER ═══ -->
+<div class="ticker-bar">
+  <div class="container-fluid">
+    <div class="ticker-inner">
+      <span class="ticker-lbl"><i class="fas fa-ambulance me-1"></i> EMERGENCY</span>
+      <div class="ticker-scroll">
+        <span>🏥 24/7 Emergency Care &nbsp;|&nbsp; 📞 +91 99999 99999 &nbsp;|&nbsp; 🚑 Ambulance: +91 88888 88888 &nbsp;|&nbsp; Gynecology · Obstetrics · Pediatrics · Women's Health &nbsp;|&nbsp; Panch Hatdi, Uganda Road, Porbandar &nbsp;|&nbsp;</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <div class="brand-logo"><div class="logo-box"><i class="fas fa-hospital-alt"></i></div><div><span class="brand-name">Riddhi</span><span class="brand-sub">Hospital</span></div></div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menu">
+      <span class="tog-icon"><span></span><span></span><span></span></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link active-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/doctors.html">Doctors</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/appointment.html">Appointment</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-2">
+          <button class="theme-btn" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon" id="themeIcon"></i></button>
+        </li>
+        <li class="nav-item ms-lg-1">
+          <a class="btn btn-nav-appt" href="pages/appointment.html"><i class="fas fa-calendar-check me-1"></i> Book Appointment</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" style="margin-top:calc(var(--nav-h) + 38px)">
+  <div class="h-shape h-s1"></div><div class="h-shape h-s2"></div>
+  <div class="h-ov"></div>
+  <div class="container hero-wrap">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="hero-badge"><i class="fas fa-shield-heart"></i> Trusted Healthcare Since 2005</div>
+        <h1 class="hero-title">Trusted Healthcare<br/><span class="g-text">For Your Family</span></h1>
+        <p class="hero-sub">Advanced Medical Care with <strong>Compassion &amp; Expertise</strong> in Porbandar — Expert Gynecology, Obstetrics &amp; Women's Healthcare.</p>
+        <div class="hero-cta">
+          <a href="pages/appointment.html" class="btn-p" style="font-size:15px;padding:13px 28px"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+          <a href="tel:+919999999999" class="btn-op" style="border-color:rgba(255,255,255,.45);color:#fff!important;font-size:15px;padding:13px 28px"><i class="fas fa-phone-alt"></i> Emergency Contact</a>
+        </div>
+        <div class="hero-quick">
+          <div class="hq-item"><i class="fas fa-map-marker-alt"></i><span>Uganda Road, Porbandar</span></div>
+          <div class="hq-item"><i class="fas fa-clock"></i><span>24/7 Emergency</span></div>
+          <div class="hq-item"><i class="fas fa-star"></i><span>4.9★ Rated</span></div>
+        </div>
+      </div>
+      <div class="col-lg-6 d-none d-lg-flex justify-content-center" data-aos="fade-left" data-aos-delay="200">
+        <div class="hero-visual">
+          <div class="h-main-card"><div class="h-hosp-ph"><i class="fas fa-hospital"></i><strong>Riddhi Hospital</strong><small>Porbandar, Gujarat</small></div></div>
+          <div class="h-float hf1"><div class="hf-ico b"><i class="fas fa-users"></i></div><div class="hf-info"><strong class="ctr" data-target="5000">0</strong><span>Patients Treated</span></div></div>
+          <div class="h-float hf2"><div class="hf-ico g"><i class="fas fa-baby"></i></div><div class="hf-info"><strong class="ctr" data-target="1200">0</strong><span>Safe Deliveries</span></div></div>
+          <div class="h-float hf3"><div class="hf-ico y"><i class="fas fa-star"></i></div><div class="hf-info"><strong>4.9</strong><span>Patient Rating</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ STATS ═══ -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="st-item" data-aos="fade-up"><div class="st-ico"><i class="fas fa-users"></i></div><div><h3><span class="ctr" data-target="5000">0</span>+</h3><p>Patients Treated</p></div></div>
+      <div class="st-item" data-aos="fade-up" data-aos-delay="70"><div class="st-ico"><i class="fas fa-calendar-alt"></i></div><div><h3><span class="ctr" data-target="20">0</span>+</h3><p>Years Experience</p></div></div>
+      <div class="st-item" data-aos="fade-up" data-aos-delay="140"><div class="st-ico"><i class="fas fa-user-md"></i></div><div><h3><span class="ctr" data-target="10">0</span>+</h3><p>Expert Doctors</p></div></div>
+      <div class="st-item" data-aos="fade-up" data-aos-delay="210"><div class="st-ico"><i class="fas fa-baby"></i></div><div><h3><span class="ctr" data-target="1200">0</span>+</h3><p>Safe Deliveries</p></div></div>
+      <div class="st-item" data-aos="fade-up" data-aos-delay="280"><div class="st-ico"><i class="fas fa-heart"></i></div><div><h3><span class="ctr" data-target="4500">0</span>+</h3><p>Happy Families</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT MINI ═══ -->
+<section class="sec-pad bg-white">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5" data-aos="fade-right">
+        <div style="position:relative;padding-bottom:20px;padding-right:20px">
+          <div class="ab-ph"><i class="fas fa-hospital-user"></i><span>Riddhi Hospital</span></div>
+          <div class="ab-badge"><i class="fas fa-award" style="font-size:24px;opacity:.9"></i><div><strong>20+</strong><span>Years Excellence</span></div></div>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="sec-tag">About Us</div>
+        <h2 class="sec-title">Compassionate Care,<br/><span class="g-text">Advanced Medicine</span></h2>
+        <p class="text-muted mb-3">Riddhi Hospital has been a pillar of healthcare in Porbandar since 2005. Located at Panch Hatdi, Uganda Road, we specialize in women's health, obstetrics, and comprehensive family care.</p>
+        <p class="text-muted mb-4">Our experienced team combines the latest medical technology with a patient-first approach — every family is cared for like our own.</p>
+        <div class="row g-0 mb-4">
+          <div class="col-sm-6">
+            <div class="chk-item"><i class="fas fa-check-circle"></i>NABH Compliant Protocols</div>
+            <div class="chk-item"><i class="fas fa-check-circle"></i>24/7 Emergency Services</div>
+            <div class="chk-item"><i class="fas fa-check-circle"></i>Modern Diagnostic Equipment</div>
+          </div>
+          <div class="col-sm-6">
+            <div class="chk-item"><i class="fas fa-check-circle"></i>Experienced Specialists</div>
+            <div class="chk-item"><i class="fas fa-check-circle"></i>Patient-First Philosophy</div>
+            <div class="chk-item"><i class="fas fa-check-circle"></i>Affordable Treatment Plans</div>
+          </div>
+        </div>
+        <a href="pages/about.html" class="btn-p"><i class="fas fa-arrow-right"></i> Learn More About Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY CHOOSE ═══ -->
+<section class="sec-pad bg-alt">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="sec-tag">Why Choose Us</div>
+      <h2 class="sec-title">Healthcare You Can <span class="g-text">Trust</span></h2>
+      <p class="sec-desc">We bring together expertise, technology, and compassion to deliver exceptional care.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="0"><div class="why-card"><div class="why-ico" style="background:#e8f4ff;color:#1a7dc4"><i class="fas fa-user-md"></i></div><h5>Expert Specialists</h5><p>Highly qualified gynecologists with 20+ years of combined experience.</p></div></div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="80"><div class="why-card"><div class="why-ico" style="background:#e6f7f5;color:#0d9488"><i class="fas fa-microscope"></i></div><h5>Advanced Technology</h5><p>State-of-the-art diagnostics, ultrasound, and modern operation theatres.</p></div></div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="160"><div class="why-card"><div class="why-ico" style="background:#fff3e0;color:#f97316"><i class="fas fa-clock"></i></div><h5>24/7 Availability</h5><p>Round-the-clock emergency services with rapid-response teams always ready.</p></div></div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="240"><div class="why-card"><div class="why-ico" style="background:#fdf2f8;color:#ec4899"><i class="fas fa-heart"></i></div><h5>Compassionate Care</h5><p>Every patient treated with dignity, empathy, and personal attention.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES PREVIEW ═══ -->
+<section class="sec-pad bg-white">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="sec-tag">What We Offer</div>
+      <h2 class="sec-title">Our Medical <span class="g-text">Services</span></h2>
+      <p class="sec-desc">Comprehensive healthcare services designed around you and your family.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up"><div class="svc-card"><div class="svc-ico" style="background:#e8f4ff;color:#1a7dc4"><i class="fas fa-venus"></i></div><h4>Gynecology</h4><p>Comprehensive women's health diagnostics and treatment of gynecological disorders.</p><a href="pages/services.html" class="svc-link">Learn More <i class="fas fa-arrow-right"></i></a></div></div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="80"><div class="svc-card" style="border-color:var(--teal);background:linear-gradient(135deg,#f0fdf9,#e6f7f5)"><div class="svc-ico" style="background:#ccfbf1;color:#0d9488"><i class="fas fa-baby"></i></div><h4>Obstetrics</h4><p>Expert care throughout pregnancy, childbirth, and postnatal recovery.</p><a href="pages/services.html" class="svc-link">Learn More <i class="fas fa-arrow-right"></i></a></div></div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="160"><div class="svc-card"><div class="svc-ico" style="background:#fff3e0;color:#f97316"><i class="fas fa-child"></i></div><h4>Pediatrics</h4><p>Specialized healthcare for children from newborn to adolescence.</p><a href="pages/services.html" class="svc-link">Learn More <i class="fas fa-arrow-right"></i></a></div></div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="240"><div class="svc-card"><div class="svc-ico" style="background:#fff0f0;color:#ef4444"><i class="fas fa-ambulance"></i></div><h4>Emergency Care</h4><p>24/7 emergency medical services with rapid response and expert critical care.</p><a href="tel:+919999999999" class="svc-link">Call Now <i class="fas fa-arrow-right"></i></a></div></div>
+    </div>
+    <div class="text-center mt-5" data-aos="fade-up"><a href="pages/services.html" class="btn-p"><i class="fas fa-th-large"></i> View All Services</a></div>
+  </div>
+</section>
+
+<!-- ═══ DOCTORS PREVIEW ═══ -->
+<section class="sec-pad bg-alt">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="sec-tag">Our Specialists</div>
+      <h2 class="sec-title">Meet Our <span class="g-text">Expert Doctors</span></h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-5" data-aos="fade-right">
+        <div class="doc-card">
+          <div class="doc-ph male"><i class="fas fa-user-md"></i></div>
+          <div style="padding:0 16px"><span class="doc-spec-badge">Gynecologist & Obstetrician</span></div>
+          <div class="doc-body">
+            <h3 class="doc-name">Dr. Modi Jigneshkumar</h3>
+            <p class="doc-spec"><i class="fas fa-stethoscope me-2"></i>Gynecologist &amp; Obstetrician</p>
+            <div class="doc-meta"><span><i class="fas fa-graduation-cap"></i>MBBS, MD (OBG)</span><span><i class="fas fa-calendar-alt"></i>20+ Years Experience</span></div>
+            <div class="doc-tags"><span>High-Risk Pregnancy</span><span>Laparoscopy</span><span>PCOS</span></div>
+            <div class="doc-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="ms-2">5.0 (200+ reviews)</span></div>
+            <div class="d-flex gap-2"><a href="pages/appointment.html" class="btn-p w-100 justify-content-center"><i class="fas fa-calendar-check"></i> Book</a><a href="https://wa.me/919999999999" class="btn-wa w-100 justify-content-center" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-5" data-aos="fade-left">
+        <div class="doc-card">
+          <div class="doc-ph female"><i class="fas fa-user-nurse"></i></div>
+          <div style="padding:0 16px"><span class="doc-spec-badge" style="background:linear-gradient(135deg,#5b2d7a,#0d9488)">Obstetrician & Gynecologist</span></div>
+          <div class="doc-body">
+            <h3 class="doc-name">Dr. Modi Pramodini A.</h3>
+            <p class="doc-spec"><i class="fas fa-stethoscope me-2"></i>Obstetrician &amp; Gynecologist</p>
+            <div class="doc-meta"><span><i class="fas fa-graduation-cap"></i>MBBS, DGO, MS (OBG)</span><span><i class="fas fa-calendar-alt"></i>18+ Years Experience</span></div>
+            <div class="doc-tags"><span>Normal Delivery</span><span>Prenatal Care</span><span>Infertility</span></div>
+            <div class="doc-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span class="ms-2">4.9 (180+ reviews)</span></div>
+            <div class="d-flex gap-2"><a href="pages/appointment.html" class="btn-p w-100 justify-content-center"><i class="fas fa-calendar-check"></i> Book</a><a href="https://wa.me/919999999999" class="btn-wa w-100 justify-content-center" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-5" data-aos="fade-up"><a href="pages/doctors.html" class="btn-op"><i class="fas fa-user-md"></i> View All Doctors</a></div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section class="sec-pad bg-white">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="sec-tag">Patient Stories</div>
+      <h2 class="sec-title">What Our <span class="g-text">Patients Say</span></h2>
+    </div>
+    <div id="testiCar" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5500">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4" data-aos="fade-up"><div class="testi-card feat"><div class="t-quote"><i class="fas fa-quote-left"></i></div><div class="t-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>"Dr. Pramodini guided me throughout my pregnancy with exceptional care. My delivery was smooth. I recommend Riddhi Hospital to every expecting mother."</p><div class="t-author"><div class="t-av a1">P</div><div><strong>Priya Mehta</strong><span>New Mother, Porbandar</span></div></div></div></div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80"><div class="testi-card"><div class="t-quote"><i class="fas fa-quote-left"></i></div><div class="t-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>"Dr. Jigneshkumar is brilliant. He diagnosed my PCOS accurately and the treatment has been very effective. Clean, modern hospital with caring staff."</p><div class="t-author"><div class="t-av a2">S</div><div><strong>Sunita Rajput</strong><span>Patient, Porbandar</span></div></div></div></div>
+            <div class="col-md-6 col-lg-4 d-none d-lg-block" data-aos="fade-up" data-aos-delay="160"><div class="testi-card"><div class="t-quote"><i class="fas fa-quote-left"></i></div><div class="t-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><p>"My wife had high-risk pregnancy. Riddhi Hospital handled everything with utmost professionalism. Both are healthy today. Forever grateful."</p><div class="t-author"><div class="t-av a3">R</div><div><strong>Rakesh Trivedi</strong><span>Grateful Father, Porbandar</span></div></div></div></div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4"><div class="testi-card feat"><div class="t-quote"><i class="fas fa-quote-left"></i></div><div class="t-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>"Best maternity hospital in Porbandar. The care during my pregnancy was exceptional. Dr. Modi answered every question with patience."</p><div class="t-author"><div class="t-av a4">M</div><div><strong>Meera Joshi</strong><span>Mother of Two</span></div></div></div></div>
+            <div class="col-md-6 col-lg-4"><div class="testi-card"><div class="t-quote"><i class="fas fa-quote-left"></i></div><div class="t-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p>"Visiting Riddhi Hospital for 5 years for routine check-ups. Doctors are knowledgeable and the service is always excellent and caring."</p><div class="t-author"><div class="t-av a5">K</div><div><strong>Kavita Solanki</strong><span>Regular Patient</span></div></div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="tc-dots carousel-indicators">
+        <button type="button" data-bs-target="#testiCar" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#testiCar" data-bs-slide-to="1"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EMERGENCY STRIP ═══ -->
+<section class="emg-strip">
+  <div class="container">
+    <div class="emg-inner">
+      <div class="emg-ring-wrap"><div class="pulse-ring"></div><i class="fas fa-ambulance"></i></div>
+      <div class="emg-text"><h3>Medical Emergency?</h3><p>Our emergency team is available 24 hours a day, 7 days a week.</p></div>
+      <div class="emg-btns">
+        <a href="tel:+919999999999" class="btn-emg"><i class="fas fa-phone-alt"></i> +91 99999 99999</a>
+        <a href="https://wa.me/919999999999" class="btn-emg-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="f-logo"><div class="logo-box"><i class="fas fa-hospital-alt"></i></div><div><span class="f-brand-name">Riddhi</span><span class="f-brand-sub">Hospital</span></div></div>
+          <p class="f-desc">Trusted healthcare for your family in Porbandar since 2005. Compassionate care, advanced medicine, expert doctors.</p>
+          <div class="f-social"><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://wa.me/919999999999" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a><a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a></div>
+        </div>
+        <div class="col-lg-2 col-md-6 col-sm-6">
+          <div class="f-col"><h5>Quick Links</h5><ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="pages/about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="pages/doctors.html"><i class="fas fa-chevron-right"></i> Our Doctors</a></li>
+            <li><a href="pages/services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            <li><a href="pages/appointment.html"><i class="fas fa-chevron-right"></i> Appointment</a></li>
+            <li><a href="pages/gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="pages/contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul></div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6">
+          <div class="f-col"><h5>Our Services</h5><ul>
+            <li><a href="pages/services.html"><i class="fas fa-chevron-right"></i> Gynecology</a></li>
+            <li><a href="pages/services.html"><i class="fas fa-chevron-right"></i> Obstetrics</a></li>
+            <li><a href="pages/services.html"><i class="fas fa-chevron-right"></i> Pediatrics</a></li>
+            <li><a href="pages/services.html"><i class="fas fa-chevron-right"></i> Women's Health</a></li>
+            <li><a href="pages/services.html"><i class="fas fa-chevron-right"></i> Pregnancy Care</a></li>
+            <li><a href="pages/services.html"><i class="fas fa-chevron-right"></i> Emergency Care</a></li>
+          </ul></div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="f-col"><h5>Contact Info</h5><div class="f-contact-list">
+            <div class="f-contact-item"><i class="fas fa-map-marker-alt"></i><span>Panch Hatdi, Uganda Road, Porbandar, Gujarat – 360575</span></div>
+            <div class="f-contact-item"><i class="fas fa-phone-alt"></i><span><a href="tel:+919999999999">+91 99999 99999</a></span></div>
+            <div class="f-contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:info@riddhihospital.in">info@riddhihospital.in</a></span></div>
+            <div class="f-contact-item"><i class="fas fa-clock"></i><span>Mon–Sat: 9AM–8PM | Emergency: 24/7</span></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container"><div class="row align-items-center">
+      <div class="col-md-6"><p>&copy; 2025 Riddhi Hospital, Porbandar. All Rights Reserved.</p></div>
+      <div class="col-md-6 text-md-end"><p>Designed with <i class="fas fa-heart text-danger"></i> for Better Healthcare</p></div>
+    </div></div>
+  </div>
+</footer>
+
+<!-- Floating Buttons -->
+<a href="https://wa.me/919999999999?text=Hello%20Riddhi%20Hospital" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="pages/appointment.html" class="appt-float" aria-label="Book Appointment"><i class="fas fa-calendar-plus"></i></a>
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="assets/script.js"></script>
+</body>
+</html>

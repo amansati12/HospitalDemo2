@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Our Services — Riddhi Hospital Porbandar</title>
+  <meta name="description" content="Comprehensive medical services at Riddhi Hospital Porbandar: Gynecology, Obstetrics, Pediatrics, Women's Health, Emergency Care and more."/>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../assets/style.css"/>
+  <style>
+    .svc-detail{background:var(--white);border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--shadow-md);border:1px solid var(--border);transition:var(--tr-slow);height:100%}
+    [data-theme="dark"] .svc-detail{background:#1e293b;border-color:#334155}
+    .svc-detail:hover{transform:translateY(-6px);box-shadow:var(--shadow-xl);border-color:var(--primary-light)}
+    .svc-top{padding:28px 24px 22px;position:relative;overflow:hidden}
+    .svc-top::before{content:'';position:absolute;top:-28px;right:-28px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.07)}
+    .svc-big-ico{width:64px;height:64px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:14px;background:rgba(255,255,255,.17);color:#fff}
+    .svc-top h3{font-size:19px;font-weight:700;color:#fff;margin-bottom:5px}
+    .svc-top p{font-size:13px;color:rgba(255,255,255,.78);margin:0;line-height:1.6}
+    .svc-bot{padding:22px 24px}
+    .svc-list{list-style:none;padding:0;margin:0 0 18px}
+    .svc-list li{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--text-body);margin-bottom:8px}
+    .svc-list li i{color:var(--teal);font-size:12px;flex-shrink:0}
+    .step-card{background:var(--white);border-radius:var(--r-lg);padding:26px 20px;text-align:center;box-shadow:var(--shadow-sm);border:1px solid var(--border);transition:var(--tr)}
+    [data-theme="dark"] .step-card{background:#1e293b;border-color:#334155}
+    .step-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
+    .step-num{width:48px;height:48px;background:var(--grad-primary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:19px;font-weight:800;margin:0 auto 14px;box-shadow:var(--shadow-blue)}
+    .step-card h5{font-size:15.5px;font-weight:700;color:var(--text-dark);margin-bottom:7px}
+    .step-card p{font-size:13.5px;color:var(--text-muted);margin:0;line-height:1.6}
+  </style>
+</head>
+<body data-theme="light">
+
+<!-- TICKER -->
+<div class="ticker-bar"><div class="container-fluid"><div class="ticker-inner">
+  <span class="ticker-lbl"><i class="fas fa-ambulance me-1"></i> EMERGENCY</span>
+  <div class="ticker-scroll"><span>🏥 24/7 Emergency Care &nbsp;|&nbsp; 📞 +91 99999 99999 &nbsp;|&nbsp; 🚑 Ambulance: +91 88888 88888 &nbsp;|&nbsp; Gynecology · Obstetrics · Pediatrics · Women's Health &nbsp;|&nbsp; Panch Hatdi, Uganda Road, Porbandar &nbsp;|&nbsp;</span></div>
+</div></div></div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="../index.html"><div class="brand-logo"><div class="logo-box"><i class="fas fa-hospital-alt"></i></div><div><span class="brand-name">Riddhi</span><span class="brand-sub">Hospital</span></div></div></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menu"><span class="tog-icon"><span></span><span></span><span></span></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+        <li class="nav-item"><a class="nav-link active-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-2"><button class="theme-btn" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon" id="themeIcon"></i></button></li>
+        <li class="nav-item ms-lg-1"><a class="btn btn-nav-appt" href="appointment.html"><i class="fas fa-calendar-check me-1"></i> Book Appointment</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container" data-aos="fade-up">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../index.html">Home</a></li><li class="breadcrumb-item active">Services</li></ol></nav>
+    <h1 class="ph-title">Our Medical <span class="g-text">Services</span></h1>
+    <p class="ph-sub">Comprehensive, compassionate healthcare services designed around you and your family at every stage of life.</p>
+  </div>
+</section>
+
+<!-- SERVICES GRID -->
+<section class="sec-pad bg-white">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="sec-tag">What We Offer</div>
+      <h2 class="sec-title">Comprehensive <span class="g-text">Care for Every Need</span></h2>
+    </div>
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="svc-detail"><div class="svc-top" style="background:linear-gradient(135deg,#1a4a6e,#1a7dc4)"><div class="svc-big-ico"><i class="fas fa-venus"></i></div><h3>Gynecology</h3><p>Comprehensive women's health diagnostics and treatment of all gynecological conditions.</p></div>
+        <div class="svc-bot"><ul class="svc-list"><li><i class="fas fa-check"></i>Routine check-ups &amp; Pap smears</li><li><i class="fas fa-check"></i>PCOS / PCOD diagnosis and treatment</li><li><i class="fas fa-check"></i>Menstrual disorder management</li><li><i class="fas fa-check"></i>Uterine fibroid treatment</li><li><i class="fas fa-check"></i>Endometriosis care</li><li><i class="fas fa-check"></i>Cervical &amp; ovarian cancer screening</li></ul>
+        <div class="d-flex gap-2"><a href="appointment.html" class="btn-p"><i class="fas fa-calendar-check"></i> Book</a><a href="https://wa.me/919999999999" class="btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consult</a></div></div></div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="svc-detail"><div class="svc-top" style="background:linear-gradient(135deg,#0d6e5e,#0d9488)"><div class="svc-big-ico"><i class="fas fa-baby"></i></div><h3>Obstetrics</h3><p>Expert care through every step of your pregnancy journey, from conception to postnatal recovery.</p></div>
+        <div class="svc-bot"><ul class="svc-list"><li><i class="fas fa-check"></i>Complete antenatal (pregnancy) care</li><li><i class="fas fa-check"></i>Normal &amp; cesarean deliveries</li><li><i class="fas fa-check"></i>High-risk pregnancy management</li><li><i class="fas fa-check"></i>Fetal monitoring &amp; anomaly scans</li><li><i class="fas fa-check"></i>Gestational diabetes management</li><li><i class="fas fa-check"></i>Postnatal &amp; breastfeeding support</li></ul>
+        <div class="d-flex gap-2"><a href="appointment.html" class="btn-p"><i class="fas fa-calendar-check"></i> Book</a><a href="https://wa.me/919999999999" class="btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consult</a></div></div></div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="svc-detail"><div class="svc-top" style="background:linear-gradient(135deg,#c25d00,#f97316)"><div class="svc-big-ico"><i class="fas fa-child"></i></div><h3>Pediatrics</h3><p>Specialized healthcare for children from newborn to adolescence, ensuring healthy growth.</p></div>
+        <div class="svc-bot"><ul class="svc-list"><li><i class="fas fa-check"></i>Newborn care &amp; NICU support</li><li><i class="fas fa-check"></i>Vaccination / immunization</li><li><i class="fas fa-check"></i>Growth &amp; developmental assessment</li><li><i class="fas fa-check"></i>Childhood illness treatment</li><li><i class="fas fa-check"></i>Nutritional counseling for children</li><li><i class="fas fa-check"></i>Neonatal jaundice management</li></ul>
+        <div class="d-flex gap-2"><a href="appointment.html" class="btn-p"><i class="fas fa-calendar-check"></i> Book</a><a href="https://wa.me/919999999999" class="btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consult</a></div></div></div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="svc-detail"><div class="svc-top" style="background:linear-gradient(135deg,#9d1fb5,#ec4899)"><div class="svc-big-ico"><i class="fas fa-heartbeat"></i></div><h3>Women's Health</h3><p>Holistic care addressing all phases of a woman's health from puberty through menopause.</p></div>
+        <div class="svc-bot"><ul class="svc-list"><li><i class="fas fa-check"></i>Puberty &amp; adolescent counseling</li><li><i class="fas fa-check"></i>Contraception &amp; family planning</li><li><i class="fas fa-check"></i>Breast health examinations</li><li><i class="fas fa-check"></i>Menopause management</li><li><i class="fas fa-check"></i>Hormone replacement therapy (HRT)</li><li><i class="fas fa-check"></i>Bone density screening</li></ul>
+        <div class="d-flex gap-2"><a href="appointment.html" class="btn-p"><i class="fas fa-calendar-check"></i> Book</a><a href="https://wa.me/919999999999" class="btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consult</a></div></div></div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="svc-detail"><div class="svc-top" style="background:linear-gradient(135deg,#15803d,#22c55e)"><div class="svc-big-ico"><i class="fas fa-hospital-user"></i></div><h3>Pregnancy Care</h3><p>Complete end-to-end pregnancy support from first trimester through postnatal recovery.</p></div>
+        <div class="svc-bot"><ul class="svc-list"><li><i class="fas fa-check"></i>First trimester ultrasound &amp; blood tests</li><li><i class="fas fa-check"></i>Anomaly scan (18–20 weeks)</li><li><i class="fas fa-check"></i>Nutritional guidance &amp; prenatal vitamins</li><li><i class="fas fa-check"></i>Childbirth preparation classes</li><li><i class="fas fa-check"></i>Postnatal check-ups (6 weeks)</li><li><i class="fas fa-check"></i>Breastfeeding &amp; lactation support</li></ul>
+        <div class="d-flex gap-2"><a href="appointment.html" class="btn-p"><i class="fas fa-calendar-check"></i> Book</a><a href="https://wa.me/919999999999" class="btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consult</a></div></div></div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="svc-detail"><div class="svc-top" style="background:linear-gradient(135deg,#991b1b,#ef4444)"><div class="svc-big-ico"><i class="fas fa-ambulance"></i></div><h3>Emergency Care</h3><p>Round-the-clock emergency medical services with rapid response and expert critical care.</p></div>
+        <div class="svc-bot"><ul class="svc-list"><li><i class="fas fa-check"></i>24/7 emergency OBG services</li><li><i class="fas fa-check"></i>Emergency C-section availability</li><li><i class="fas fa-check"></i>Obstetric haemorrhage management</li><li><i class="fas fa-check"></i>Eclampsia emergency treatment</li><li><i class="fas fa-check"></i>Ectopic pregnancy surgery</li><li><i class="fas fa-check"></i>Ambulance coordination</li></ul>
+        <div class="d-flex gap-2"><a href="tel:+919999999999" class="btn-p" style="background:linear-gradient(135deg,#c0392b,#ef4444)"><i class="fas fa-phone-alt"></i> Call Now</a><a href="https://wa.me/919999999999" class="btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a></div></div></div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="svc-detail"><div class="svc-top" style="background:linear-gradient(135deg,#3730a3,#6366f1)"><div class="svc-big-ico"><i class="fas fa-shield-alt"></i></div><h3>Preventive Healthcare</h3><p>Proactive health screenings, vaccinations and wellness programs to keep your family healthy.</p></div>
+        <div class="svc-bot"><ul class="svc-list"><li><i class="fas fa-check"></i>Annual health check-up packages</li><li><i class="fas fa-check"></i>Cervical cancer vaccination (HPV)</li><li><i class="fas fa-check"></i>Thyroid &amp; hormonal screening</li><li><i class="fas fa-check"></i>Diabetes &amp; BP screening</li><li><i class="fas fa-check"></i>Bone density assessments</li><li><i class="fas fa-check"></i>Diet &amp; lifestyle guidance</li></ul>
+        <div class="d-flex gap-2"><a href="appointment.html" class="btn-p"><i class="fas fa-calendar-check"></i> Book</a><a href="https://wa.me/919999999999" class="btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consult</a></div></div></div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="svc-detail"><div class="svc-top" style="background:linear-gradient(135deg,#0e7490,#06b6d4)"><div class="svc-big-ico"><i class="fas fa-cut"></i></div><h3>Laparoscopic Surgery</h3><p>Minimally invasive procedures for faster recovery and less post-operative discomfort.</p></div>
+        <div class="svc-bot"><ul class="svc-list"><li><i class="fas fa-check"></i>Laparoscopic hysterectomy</li><li><i class="fas fa-check"></i>Ovarian cyst removal</li><li><i class="fas fa-check"></i>Tubectomy (sterilization)</li><li><i class="fas fa-check"></i>Fibroid (myomectomy) surgery</li><li><i class="fas fa-check"></i>Endometriosis treatment</li><li><i class="fas fa-check"></i>Diagnostic laparoscopy</li></ul>
+        <div class="d-flex gap-2"><a href="appointment.html" class="btn-p"><i class="fas fa-calendar-check"></i> Book</a><a href="https://wa.me/919999999999" class="btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consult</a></div></div></div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="svc-detail"><div class="svc-top" style="background:linear-gradient(135deg,#92400e,#f59e0b)"><div class="svc-big-ico"><i class="fas fa-user-md"></i></div><h3>General Consultation</h3><p>Expert medical consultation for general health concerns with thorough evaluation and diagnosis.</p></div>
+        <div class="svc-bot"><ul class="svc-list"><li><i class="fas fa-check"></i>General OPD consultation</li><li><i class="fas fa-check"></i>Second opinion consultations</li><li><i class="fas fa-check"></i>Prescription review &amp; management</li><li><i class="fas fa-check"></i>Lab test interpretation</li><li><i class="fas fa-check"></i>Post-discharge follow-up</li><li><i class="fas fa-check"></i>WhatsApp teleconsultation</li></ul>
+        <div class="d-flex gap-2"><a href="appointment.html" class="btn-p"><i class="fas fa-calendar-check"></i> Book</a><a href="https://wa.me/919999999999" class="btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Consult</a></div></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sec-pad bg-alt">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="sec-tag">Simple Process</div>
+      <h2 class="sec-title">How to Get <span class="g-text">Treatment</span></h2>
+      <p class="sec-desc">Getting quality healthcare at Riddhi Hospital is simple, fast, and stress-free.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up"><div class="step-card"><div class="step-num">1</div><h5>Book Appointment</h5><p>Call, WhatsApp, or use our online form to schedule a convenient appointment.</p></div></div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="80"><div class="step-card"><div class="step-num">2</div><h5>Visit Hospital</h5><p>Arrive at Riddhi Hospital on Uganda Road at your scheduled time.</p></div></div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="160"><div class="step-card"><div class="step-num">3</div><h5>Consultation</h5><p>Meet our specialist for a thorough examination and detailed diagnosis.</p></div></div>
+      <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="240"><div class="step-card"><div class="step-num">4</div><h5>Treatment &amp; Recovery</h5><p>Receive personalised treatment and follow-up care for complete recovery.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec-pad bg-white">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4" data-aos="fade-right">
+        <div class="sec-tag">FAQ</div>
+        <h2 class="sec-title">Service <span class="g-text">Questions</span></h2>
+        <p class="text-muted mb-4">Have a question about our services? We're here to help.</p>
+        <a href="contact.html" class="btn-p"><i class="fas fa-envelope"></i> Contact Us</a>
+      </div>
+      <div class="col-lg-8" data-aos="fade-left">
+        <div class="accordion" id="svcFaq">
+          <div class="accordion-item faq-item"><h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#sf1">Do you perform normal (vaginal) deliveries?</button></h2><div id="sf1" class="accordion-collapse collapse show" data-bs-parent="#svcFaq"><div class="accordion-body">Yes. Our expert obstetricians handle both normal vaginal deliveries and cesarean (C-section) deliveries with full anaesthesia and OT support. We encourage natural delivery wherever clinically appropriate.</div></div></div>
+          <div class="accordion-item faq-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf2">Is ultrasound available at the hospital?</button></h2><div id="sf2" class="accordion-collapse collapse" data-bs-parent="#svcFaq"><div class="accordion-body">Yes. We have an in-house ultrasound centre with a qualified sonographer for routine, dating, anomaly, growth, and Doppler scans throughout pregnancy.</div></div></div>
+          <div class="accordion-item faq-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf3">Can I get a blood test done at Riddhi Hospital?</button></h2><div id="sf3" class="accordion-collapse collapse" data-bs-parent="#svcFaq"><div class="accordion-body">Yes, our in-house pathology lab provides complete blood counts, hormonal panels, thyroid tests, diabetes screening, and all routine blood and urine investigations.</div></div></div>
+          <div class="accordion-item faq-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf4">Do you treat PCOS and menstrual problems?</button></h2><div id="sf4" class="accordion-collapse collapse" data-bs-parent="#svcFaq"><div class="accordion-body">Absolutely. PCOS, irregular periods, heavy bleeding, and painful periods are among the most common conditions we treat. We offer both medical and surgical management.</div></div></div>
+          <div class="accordion-item faq-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf5">Is laparoscopic surgery available here?</button></h2><div id="sf5" class="accordion-collapse collapse" data-bs-parent="#svcFaq"><div class="accordion-body">Yes. Dr. Modi Jigneshkumar is trained in laparoscopic (keyhole) surgery. We perform laparoscopic hysterectomy, ovarian cystectomy, tubectomy, myomectomy, and diagnostic procedures.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="sec-pad" style="background:var(--grad-dark)">
+  <div class="container"><div class="row align-items-center g-4">
+    <div class="col-lg-8" data-aos="fade-right"><div class="sec-tag wh">Get Started</div><h2 class="sec-title" style="color:#fff">Ready for <span style="color:#7dd3c8">Expert Care?</span></h2><p style="color:rgba(255,255,255,.72)">Book your appointment today. Our team will ensure you receive the best possible care.</p></div>
+    <div class="col-lg-4 text-lg-end" data-aos="fade-left"><div class="d-flex flex-column gap-3"><a href="appointment.html" class="btn-wh justify-content-center"><i class="fas fa-calendar-check"></i> Book Appointment</a><a href="tel:+919999999999" class="btn-emg-wa justify-content-center"><i class="fas fa-phone-alt"></i> +91 99999 99999</a></div></div>
+  </div></div>
+</section>
+
+<!-- EMERGENCY STRIP -->
+<section class="emg-strip"><div class="container"><div class="emg-inner">
+  <div class="emg-ring-wrap"><div class="pulse-ring"></div><i class="fas fa-ambulance"></i></div>
+  <div class="emg-text"><h3>Medical Emergency?</h3><p>Our emergency team is available 24 hours a day, 7 days a week.</p></div>
+  <div class="emg-btns"><a href="tel:+919999999999" class="btn-emg"><i class="fas fa-phone-alt"></i> +91 99999 99999</a><a href="https://wa.me/919999999999" class="btn-emg-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a></div>
+</div></div></section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-top"><div class="container"><div class="row g-4">
+    <div class="col-lg-4 col-md-6"><div class="f-logo"><div class="logo-box"><i class="fas fa-hospital-alt"></i></div><div><span class="f-brand-name">Riddhi</span><span class="f-brand-sub">Hospital</span></div></div><p class="f-desc">Trusted healthcare for your family in Porbandar since 2005.</p><div class="f-social"><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://wa.me/919999999999" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a><a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a></div></div>
+    <div class="col-lg-2 col-md-6 col-sm-6"><div class="f-col"><h5>Quick Links</h5><ul><li><a href="../index.html"><i class="fas fa-chevron-right"></i> Home</a></li><li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li><li><a href="doctors.html"><i class="fas fa-chevron-right"></i> Doctors</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li><li><a href="appointment.html"><i class="fas fa-chevron-right"></i> Appointment</a></li><li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li><li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li></ul></div></div>
+    <div class="col-lg-3 col-md-6 col-sm-6"><div class="f-col"><h5>Our Services</h5><ul><li><a href="services.html"><i class="fas fa-chevron-right"></i> Gynecology</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Obstetrics</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Pediatrics</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Women's Health</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Pregnancy Care</a></li><li><a href="services.html"><i class="fas fa-chevron-right"></i> Emergency Care</a></li></ul></div></div>
+    <div class="col-lg-3 col-md-6"><div class="f-col"><h5>Contact Info</h5><div class="f-contact-list"><div class="f-contact-item"><i class="fas fa-map-marker-alt"></i><span>Panch Hatdi, Uganda Road, Porbandar, Gujarat – 360575</span></div><div class="f-contact-item"><i class="fas fa-phone-alt"></i><span><a href="tel:+919999999999">+91 99999 99999</a></span></div><div class="f-contact-item"><i class="fas fa-envelope"></i><span><a href="mailto:info@riddhihospital.in">info@riddhihospital.in</a></span></div><div class="f-contact-item"><i class="fas fa-clock"></i><span>Mon–Sat: 9AM–8PM | Emergency: 24/7</span></div></div></div></div>
+  </div></div></div>
+  <div class="footer-bottom"><div class="container"><div class="row align-items-center"><div class="col-md-6"><p>&copy; 2025 Riddhi Hospital, Porbandar. All Rights Reserved.</p></div><div class="col-md-6 text-md-end"><p>Designed with <i class="fas fa-heart text-danger"></i> for Better Healthcare</p></div></div></div></div>
+</footer>
+
+<a href="https://wa.me/919999999999" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="appointment.html" class="appt-float" aria-label="Book Appointment"><i class="fas fa-calendar-plus"></i></a>
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="../assets/script.js"></script>
+</body>
+</html>
